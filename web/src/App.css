@@ -1,0 +1,82 @@
+#root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  color: #888;
+  margin-top: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #333;
+}
+
+th {
+  font-weight: 600;
+  border-bottom: 2px solid #555;
+}
+
+.query-runner {
+  margin-top: 2rem;
+}
+
+.query-runner textarea {
+  width: 100%;
+  font-family: monospace;
+  font-size: 0.9rem;
+  padding: 0.5rem;
+  background: #1a1a1a;
+  color: inherit;
+  border: 1px solid #333;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.query-runner button {
+  margin-top: 0.5rem;
+}
+
+.results {
+  background: #1a1a1a;
+  padding: 1rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.error {
+  color: #ff6b6b;
+}
+
+@media (prefers-color-scheme: light) {
+  .query-runner textarea {
+    background: #f5f5f5;
+    border-color: #ccc;
+  }
+  .results {
+    background: #f5f5f5;
+  }
+  th {
+    border-bottom-color: #ccc;
+  }
+  td {
+    border-bottom-color: #ddd;
+  }
+}
